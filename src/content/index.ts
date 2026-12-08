@@ -915,6 +915,7 @@ function redrawMarkers() {
 
 // --- INIT ---
 loadAnnotations();
+activate();
 window.addEventListener('resize', redrawMarkers);
 
 chrome.runtime.onMessage.addListener((msg) => {

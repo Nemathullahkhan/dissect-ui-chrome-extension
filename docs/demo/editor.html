@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hero.tsx — Harbor — Visual Studio Code</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #1e1e1e; color: #d4d4d4; font-family: "Segoe UI", system-ui, sans-serif; }
+    .window { height: 100vh; display: grid; grid-template-rows: 30px 1fr 22px; }
+    .titlebar {
+      background: #3c3c3c; display: flex; align-items: center; justify-content: center;
+      font-size: 12px; color: #cccccc; position: relative;
+    }
+    .lights { position: absolute; left: 12px; display: flex; gap: 6px; }
+    .lights i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+    .lights i:nth-child(1) { background: #ff5f57; }
+    .lights i:nth-child(2) { background: #febc2e; }
+    .lights i:nth-child(3) { background: #28c840; }
+    .body { display: grid; grid-template-columns: 48px 240px 1fr; min-height: 0; }
+    .activity { background: #333333; display: flex; flex-direction: column; align-items: center; padding-top: 8px; gap: 4px; }
+    .activity span { width: 48px; height: 48px; display: grid; place-items: center; color: #858585; }
+    .activity span.on { color: #fff; border-left: 2px solid #fff; }
+    .side { background: #252526; border-right: 1px solid #1e1e1e; padding: 8px 0 0; font-size: 13px; }
+    .side h4 { margin: 0; padding: 6px 16px 8px; font-size: 11px; letter-spacing: 0.08em; color: #bbbbbb; font-weight: 600; }
+    .tree { color: #cccccc; }
+    .tree div { padding: 3px 8px 3px 16px; }
+    .tree .nest { padding-left: 28px; }
+    .tree .deep { padding-left: 44px; }
+    .tree .open { background: #37373d; }
+    .editor { display: grid; grid-template-rows: 35px 1fr; min-width: 0; background: #1e1e1e; }
+    .tabs { background: #2d2d2d; display: flex; align-items: flex-end; }
+    .tab { background: #1e1e1e; color: #fff; font-size: 13px; padding: 8px 16px; border-top: 1px solid #007acc; }
+    pre {
+      margin: 0; padding: 12px 0 24px; font-family: Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55;
+      overflow: hidden;
+    }
+    .line { display: grid; grid-template-columns: 48px 1fr; }
+    .line b { color: #858585; font-weight: 400; text-align: right; padding-right: 16px; }
+    .line.hit { background: #264f78; }
+    .k { color: #c586c0; } .s { color: #ce9178; } .f { color: #dcdcaa; } .p { color: #9cdcfe; }
+    .status { background: #007acc; color: white; display: flex; justify-content: space-between; padding: 0 12px; font-size: 12px; align-items: center; }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="titlebar">
+      <div class="lights"><i></i><i></i><i></i></div>
+      Hero.tsx — Harbor — Visual Studio Code
+    </div>
+    <div class="body">
+      <div class="activity">
+        <span class="on">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
+        </span>
+        <span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.5-3.5"/></svg>
+        </span>
+        <span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></svg>
+        </span>
+      </div>
+      <aside class="side">
+        <h4>EXPLORER: HARBOR</h4>
+        <div class="tree">
+          <div>▾ src</div>
+          <div class="nest">▾ components</div>
+          <div class="deep open">Hero.tsx</div>
+          <div class="deep">WeekBoard.tsx</div>
+          <div class="deep">FeatureGrid.tsx</div>
+          <div class="nest">App.tsx</div>
+          <div>package.json</div>
+        </div>
+      </aside>
+      <section class="editor">
+        <div class="tabs"><div class="tab">Hero.tsx</div></div>
+        <pre>
+<div class="line"><b>40</b><span>      &lt;<span class="k">div</span> <span class="p">className</span>=<span class="s">"actions"</span>&gt;</span></div>
+<div class="line"><b>41</b><span>        &lt;<span class="k">button</span></span></div>
+<div class="line hit"><b>42</b><span>          <span class="p">className</span>=<span class="s">"cta"</span></span></div>
+<div class="line"><b>43</b><span>          <span class="p">onClick</span>={<span class="f">startTrial</span>}</span></div>
+<div class="line"><b>44</b><span>        &gt;</span></div>
+<div class="line"><b>45</b><span>          Start free trial</span></div>
+<div class="line"><b>46</b><span>        &lt;/<span class="k">button</span>&gt;</span></div>
+<div class="line"><b>47</b><span>      &lt;/<span class="k">div</span>&gt;</span></div>
+        </pre>
+      </section>
+    </div>
+    <div class="status"><span>main</span><span>Ln 42, Col 11 &nbsp; TypeScript React &nbsp; UTF-8</span></div>
+  </div>
+</body>
+</html>
